@@ -1,0 +1,18 @@
+{
+  "name": "home-expense-tracker-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for HomeExpenseTracker",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:debug": "playwright test --debug",
+    "test:failed": "playwright test --last-failed",
+    "test:failed:headed": "playwright test --last-failed --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "http-server": "^14.1.1"
+  }
+}
